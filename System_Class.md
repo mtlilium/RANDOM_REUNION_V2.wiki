@@ -112,6 +112,7 @@ MapBuildingScriptからの要請に応じて、実際にSpriteや当たり判定
 Rayで目標を探して、見つけたら一定距離まで近づいてくる
 <div>
 Transformを持つオブジェクトにアタッチ、以下のパラメータを設定してつかう
+<div>
 dest:目的地を表すTransform  
 <div>
 serchRange:Rayの届く距離（索敵範囲）
