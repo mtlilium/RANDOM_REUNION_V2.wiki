@@ -13,6 +13,9 @@
     * [MapControllScript](#MapControllScript)
     * [MapBuildingScript](#MapBuildingScript)
     * [MapChipScript](#MapChipScript)
+* [キャラクター関係](#Classes_Character)
+    * [RaycastTrackerScript](#RaycastTrackerScript)
+
 ***
 ## <a id="Interface">インターフェース</a>
 <details><summary><a id="IJsonIO">IJsonIO</a></summary><div>  
@@ -102,3 +105,20 @@ MapControllScriptからの要請に応じて、建物単位でのデータ読み
 <details><summary><a id="MapChipScript">MapChipScript</a></summary><div> 
 MapBuildingScriptからの要請に応じて、実際にSpriteや当たり判定を司る。  
 </div></details>
+
+## <a id="Classes_Character">キャラクター関係</a>
+<details>
+<summary><a id="RaycastTrackerScript">RaycastTrackerScript</a></summary>
+Rayで目標を探して、見つけたら一定距離まで近づいてくる
+<div>
+Transformを持つオブジェクトにアタッチ、以下のパラメータを設定してつかう
+dest:目的地を表すTransform  
+<div>
+serchRange:Rayの届く距離（索敵範囲）
+<div>  
+behaveRange:この距離まで近づいたら攻撃とかする  
+<div>
+speed:目的地に向かう時のスピード
+<div>
+攻撃や、見つけてない時の徘徊をどうするかは未定（継承するか、関数渡すか）
+</details>
